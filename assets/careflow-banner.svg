@@ -1,10 +1,61 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-<title id="title">CareFlow AI</title><desc id="desc">Predictive hospital operations command center banner.</desc>
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10172d"/><stop offset=".55" stop-color="#183c55"/><stop offset="1" stop-color="#087e83"/></linearGradient><linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#76f0dc"/><stop offset="1" stop-color="#54a8ff"/></linearGradient><pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#c5f5f0" stroke-opacity=".08"/></pattern></defs>
-<rect width="1200" height="360" rx="28" fill="url(#bg)"/><rect width="1200" height="360" rx="28" fill="url(#grid)"/>
-<circle cx="1010" cy="150" r="170" fill="#58d9d0" opacity=".08"/><circle cx="1010" cy="150" r="118" fill="none" stroke="#8ef4e4" stroke-opacity=".3" stroke-width="2"/><circle cx="1010" cy="150" r="82" fill="none" stroke="#8ef4e4" stroke-opacity=".45" stroke-width="2"/>
-<g transform="translate(930 70)" fill="none" stroke="url(#glow)" stroke-width="9" stroke-linecap="round"><path d="M80 0v160M0 80h160"/><path d="M80 25c-28 0-49 21-49 49 0 37 49 86 49 86s49-49 49-86c0-28-21-49-49-49z" stroke-width="3" opacity=".55"/></g>
-<g fill="#b8fff2" opacity=".8"><circle cx="835" cy="76" r="4"/><circle cx="1120" cy="255" r="5"/><circle cx="875" cy="270" r="3"/></g>
-<text x="76" y="132" fill="#e9fffb" font-family="Arial,Helvetica,sans-serif" font-size="62" font-weight="700">CareFlow AI</text><text x="80" y="184" fill="#9cefe3" font-family="Arial,Helvetica,sans-serif" font-size="25" letter-spacing="5">PREDICT  •  OPTIMIZE  •  ACT</text><text x="80" y="238" fill="#d2e7ef" font-family="Arial,Helvetica,sans-serif" font-size="20">An intelligent command center for proactive hospital operations</text>
-<rect x="80" y="278" width="158" height="36" rx="18" fill="#d5fff5" fill-opacity=".14" stroke="#a2f4e7" stroke-opacity=".5"/><text x="159" y="302" text-anchor="middle" fill="#dffff8" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700">GEMINI POWERED</text>
+<title id="title">CareFlow AI — Hospital Operations Command Center</title>
+<desc id="desc">A hospital supervisor monitors patient flow, bed availability, staff coordination and operational alerts from a unified command center.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101b32"/><stop offset=".58" stop-color="#173b50"/><stop offset="1" stop-color="#087f83"/></linearGradient>
+  <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#203e55"/><stop offset="1" stop-color="#142b40"/></linearGradient>
+  <linearGradient id="aqua" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8af3df"/><stop offset="1" stop-color="#51b9e8"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#c8fff5" stroke-opacity=".055"/></pattern>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#071522" flood-opacity=".35"/></filter>
+</defs>
+<rect width="1200" height="360" rx="26" fill="url(#bg)"/><rect width="1200" height="360" rx="26" fill="url(#grid)"/>
+<circle cx="1000" cy="170" r="220" fill="#62e5d0" opacity=".055"/>
+<!-- Brand and message -->
+<g font-family="Arial,Helvetica,sans-serif">
+  <text x="68" y="112" fill="#effffb" font-size="58" font-weight="700" letter-spacing="-1.5">CareFlow AI</text>
+  <text x="72" y="157" fill="#8ef0df" font-size="19" font-weight="700" letter-spacing="3.5">HOSPITAL OPERATIONS COMMAND CENTER</text>
+  <text x="72" y="205" fill="#d6e9ef" font-size="19">One clear view of patients, beds, staff and priorities.</text>
+  <text x="72" y="235" fill="#d6e9ef" font-size="19">Helping hospital teams stay ahead of the daily rush.</text>
+</g>
+<!-- Command-center display wall -->
+<g filter="url(#shadow)">
+  <rect x="690" y="48" width="450" height="230" rx="18" fill="#0c1d2c" stroke="#7de8d8" stroke-opacity=".48" stroke-width="2"/>
+  <rect x="706" y="64" width="418" height="198" rx="10" fill="url(#screen)"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif">
+  <text x="726" y="91" fill="#e9fffb" font-size="14" font-weight="700" letter-spacing="1.5">LIVE HOSPITAL OVERVIEW</text>
+  <circle cx="1092" cy="86" r="5" fill="#72e8b4"/><text x="1078" y="91" fill="#9fead8" font-size="10" text-anchor="end">LIVE</text>
+  <!-- metric tiles -->
+  <g>
+    <rect x="726" y="106" width="112" height="55" rx="8" fill="#244b60"/><text x="738" y="125" fill="#a8d4df" font-size="10">PATIENTS</text><text x="738" y="149" fill="#f3fffc" font-size="23" font-weight="700">128</text>
+    <rect x="848" y="106" width="112" height="55" rx="8" fill="#244b60"/><text x="860" y="125" fill="#a8d4df" font-size="10">BEDS FREE</text><text x="860" y="149" fill="#8af3df" font-size="23" font-weight="700">24</text>
+    <rect x="970" y="106" width="132" height="55" rx="8" fill="#244b60"/><text x="982" y="125" fill="#a8d4df" font-size="10">STAFF ON DUTY</text><text x="982" y="149" fill="#f3fffc" font-size="23" font-weight="700">36</text>
+  </g>
+  <!-- patient flow chart -->
+  <rect x="726" y="174" width="218" height="72" rx="8" fill="#19374b"/>
+  <text x="739" y="192" fill="#b8dce1" font-size="10" font-weight="700">PATIENT FLOW</text>
+  <path d="M740 228 L770 217 L798 222 L827 202 L855 211 L884 195 L925 202" fill="none" stroke="#7ce8d5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M740 228 L770 217 L798 222 L827 202 L855 211 L884 195 L925 202 L925 237 L740 237Z" fill="#65dcca" opacity=".10"/>
+  <!-- operational alerts -->
+  <rect x="954" y="174" width="148" height="72" rx="8" fill="#19374b"/>
+  <text x="966" y="192" fill="#b8dce1" font-size="10" font-weight="700">PRIORITY ALERTS</text>
+  <circle cx="970" cy="210" r="4" fill="#ffc66e"/><text x="981" y="214" fill="#f4e6c9" font-size="10">Queue building</text>
+  <circle cx="970" cy="229" r="4" fill="#78e7c0"/><text x="981" y="233" fill="#d6f8eb" font-size="10">Ward updated</text>
+</g>
+<!-- Supervisor silhouette in front of command desk -->
+<g filter="url(#shadow)">
+  <path d="M858 310 Q864 265 902 255 L940 255 Q977 266 982 310Z" fill="#d8f4f0"/>
+  <path d="M890 273 L920 294 L950 273 L963 310 L878 310Z" fill="#3b8190"/>
+  <circle cx="921" cy="226" r="27" fill="#d9a987"/>
+  <path d="M894 222 Q896 190 925 193 Q949 194 950 221 Q937 210 924 211 Q908 211 894 222Z" fill="#263647"/>
+  <path d="M909 252 L921 267 L934 252" fill="none" stroke="#f4fffc" stroke-width="4"/>
+  <path d="M918 267 L921 282 L924 267" fill="#f4fffc"/>
+</g>
+<!-- small hospital cross / flow markers -->
+<g stroke="url(#aqua)" stroke-width="5" stroke-linecap="round" opacity=".9">
+  <path d="M628 105v28M614 119h28"/><path d="M625 185v18M616 194h18"/>
+</g>
+<g fill="#9af3df" opacity=".75"><circle cx="652" cy="73" r="3"/><circle cx="650" cy="240" r="4"/><circle cx="1158" cy="303" r="4"/></g>
+<rect x="72" y="270" width="210" height="36" rx="18" fill="#d5fff5" fill-opacity=".13" stroke="#9af3df" stroke-opacity=".55"/>
+<text x="177" y="293" text-anchor="middle" fill="#e4fff8" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" letter-spacing="1">PREDICT • COORDINATE • IMPROVE</text>
 </svg>
