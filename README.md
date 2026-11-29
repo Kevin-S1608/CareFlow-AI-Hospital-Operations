@@ -1,681 +1,182 @@
 # 🏥 CareFlow AI
 
-### Predict. Optimize. Act.
+<p align="center">
+  <img src="assets/careflow-banner.svg" alt="CareFlow AI — Predict, Optimize, Act" width="100%" />
+</p>
 
-> **An AI-powered Hospital Operations Command Center for predictive, proactive, and explainable healthcare operations.**
+<p align="center">
+  <strong>An AI-powered hospital operations command center for predictive, proactive and explainable operational decisions.</strong>
+</p>
 
-CareFlow AI is an intelligent hospital operations platform designed to help hospital administrators and operations teams **predict patient demand, anticipate queue pressure, identify bottlenecks, optimize resources, and take action before operational stress becomes a crisis.**
-
-Instead of reacting to overcrowding after it happens, CareFlow AI focuses on:
-
-**PREDICT → RECOMMEND → SIMULATE → ACT → EVALUATE → IMPROVE**
-
----
-
-## 🚨 The Problem
-
-Hospital operations are highly dynamic.
-
-Patient arrivals fluctuate throughout the day, waiting queues grow unexpectedly, staff availability changes, consultation rooms become constrained, and one overloaded department can create a chain reaction across the hospital.
-
-Traditional monitoring systems mainly show the **current state**.
-
-But hospital teams need to know:
-
-- What is likely to happen next?
-- Where will the next bottleneck occur?
-- Why is the queue increasing?
-- When could the hospital enter a critical state?
-- Which resources should be reallocated?
-- What happens if staff or resources become unavailable?
-- Will a proposed intervention actually reduce waiting time?
-
-### CareFlow AI turns operational data into proactive decisions.
+<p align="center">
+  <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-7-3178C6?logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_Gemini-AI-8E75B2?logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-Prototype-16A085" />
+</p>
 
 ---
 
-# 💡 Our Solution
+## ✨ The idea
 
-CareFlow AI combines:
+Hospitals are dynamic environments. Patient arrivals fluctuate, queues build up, departments become overloaded and staff or room availability can change quickly. A dashboard that only reports the current situation may not be enough.
 
-**Real-Time-Style Monitoring**
-+
-**Predictive Intelligence**
-+
-**Bottleneck & Root-Cause Analysis**
-+
-**AI Recommendations**
-+
-**What-If Simulation**
-+
-**Hospital Digital Twin**
-+
-**Gemini-Powered Copilot**
+**CareFlow AI explores a more proactive approach:** turn operational data into forecasts, identify possible bottlenecks, explain contributing factors and let teams explore potential interventions before acting.
 
-to create a unified hospital operations command center.
+> **Predict → Explain → Recommend → Simulate → Evaluate**
 
-The platform doesn't just tell operators **what is happening**.
+## 🧭 At a glance
 
-It helps explain:
-
-> **What is happening → Why it is happening → What could happen next → What action should be considered → What the expected impact could be.**
-
----
-
-# 🎯 Core Capabilities
-
-## 📊 1. Hospital Operations Dashboard
-
-Monitor the operational state of the hospital from a single command center.
-
-### Monitored indicators include:
-
-- Patient arrivals
-- Patients waiting
-- Department workload
-- Doctor availability
-- Nurse availability
-- Consultation-room availability
-- Registration-counter availability
-- Resource utilization
-- Hospital operational stress
-
----
-
-## 🔮 2. Predictive Intelligence
-
-CareFlow AI looks beyond the current operational state.
-
-### Forecasting capabilities include:
-
-- Patient arrival forecasting
-- Next 1–2 hour arrival prediction
-- Peak-hour prediction
-- Department-wise demand prediction
-- Waiting-time prediction
-- Future queue-pressure prediction
-- Resource-shortage prediction
-- Bottleneck prediction
-- Crisis-before-it-happens warning
-- Forecast confidence
-- Data-quality indicators
-
-### Queue Pressure Score
-
-CareFlow AI uses a 0–100 operational queue-pressure score:
-
-| Score | Status |
+| Challenge | CareFlow AI capability |
 |---|---|
-| 0–30 | 🟢 Low |
-| 31–60 | 🟡 Moderate |
-| 61–80 | 🟠 High |
-| 81–100 | 🔴 Critical |
-
----
-
-# ⚠️ 3. Early Warning & Crisis Prediction
-
-CareFlow AI is designed to identify operational stress **before it becomes a visible crisis**.
-
-The system can surface:
-
-- Sudden arrival spikes
-- Unusual consultation durations
-- Sudden resource reductions
-- Unexpected queue growth
-- Potential resource shortages
-- Increasing bottleneck severity
-- Predicted future waiting time
-- Predicted future queue pressure
-
-### Crisis Countdown
-
-When operational conditions indicate increasing risk, CareFlow AI can provide a projected **time-to-crisis** indicator.
-
-This shifts hospital operations from:
-
-**Reactive → Proactive**
-
----
-
-# 🔍 4. Bottleneck Detection & Root Cause Analysis
-
-When a queue increases, simply displaying the queue isn't enough.
-
-CareFlow AI analyzes operational conditions to identify:
-
-### Bottleneck
-
-Which part of the patient flow is becoming constrained?
-
-### Severity
-
-How serious is the bottleneck?
-
-### Root Cause
-
-What operational factor is contributing to it?
-
-### Contributing Factors
-
-Which additional conditions are increasing the pressure?
-
-### Downstream Impact
-
-How could the bottleneck affect other departments?
-
-### Cross-Department Impact
-
-Could pressure in one department propagate through the hospital?
-
-This allows operators to understand:
-
-> **"Why is the queue increasing?"**
-
-rather than only seeing:
-
-> **"The queue is increasing."**
-
----
-
-# 🤖 5. AI Operations Recommendations
-
-CareFlow AI can generate operational recommendations based on the current hospital state.
-
-Potential recommendations include:
-
-- Doctor allocation
-- Nurse allocation
-- Registration-counter allocation
-- Consultation-room allocation
-- Resource redistribution
-- Underutilized-resource detection
-- Overutilized-resource detection
-- Potential shortage detection
-
-Each recommendation can include:
-
-### Expected Impact
-
-What improvement could the intervention produce?
-
-### Risk if Ignored
-
-What could happen if the operational issue is not addressed?
-
-### Explainable Reasoning
-
-Why is the recommendation being made?
-
----
-
-# 🧪 6. What-If Scenario Simulator
-
-Hospital operations change constantly.
-
-CareFlow AI provides a simulation environment to explore:
-
-> **"What happens if...?"**
-
-### Adjustable parameters
-
-- Patient arrival rate
-- Number of doctors
-- Number of nurses
-- Registration counters
-- Consultation rooms
-- Consultation duration
-- Priority patient percentage
-- Emergency patient percentage
-
-### Simulated outputs
-
-- Waiting time
-- Queue pressure
-- Patient backlog
-- Resource utilization
-- Hospital stress
-- Bottleneck
-
-### Preset scenarios
-
-- Normal Day
-- Morning Peak
-- Patient Surge
-- Staff Shortage
-- Emergency Surge
-
----
-
-# 🔄 7. Intervention Simulator
-
-CareFlow AI can compare:
-
-### Current State
-⬇️
-### Recommended Intervention
-⬇️
-### Simulated Future State
-
-The system provides a **before-vs-after operational comparison** to estimate the potential impact of an intervention.
-
-This helps operators evaluate an action before applying it to the real environment.
-
----
-
-# 🏥 8. Hospital Digital Twin
-
-CareFlow AI includes a simplified operational **Hospital Digital Twin** representing patient movement through the hospital.
-
-### Patient Flow
-
-```text
-Patient Arrival
-       ↓
-Registration
-       ↓
-Waiting
-       ↓
-Consultation
-       ↓
-Lab
-       ↓
-Pharmacy
-       ↓
-Discharge
-
-The Digital Twin visualizes:
-
-Patient counts
-Department load
-Node status
-Resource pressure
-Staff workload
-Operational bottlenecks
-
-This provides a visual representation of the hospital's operational state.
-
-🚑 9. Emergency & Surge Mode
-
-CareFlow AI includes an operational emergency simulation mode.
-
-It can model:
-
-Increased emergency arrivals
-Increased priority load
-Emergency staffing requirements
-Resource pressure
-Queue changes
-Operational stress
-
-The system can then generate an emergency operating plan and staffing recommendations.
-
-🚦 10. Priority Queue Simulation
-
-Patients can be modeled using operational priority levels:
-
-Standard
-   ↓
-Priority
-   ↓
-Emergency
-
-This allows the system to simulate how changing priority loads can affect:
-
-Waiting time
-Queue pressure
-Staff workload
-Department stress
-Patient flow
-🧠 11. CareFlow Copilot
-
-CareFlow Copilot is the Gemini-powered conversational intelligence layer of CareFlow AI.
-
-Instead of behaving like a generic chatbot, Copilot uses the current simulated hospital operational state to answer operational questions.
-
-Example questions
-
-Which department needs attention?
-
-Why is the queue increasing?
-
-What is causing the current bottleneck?
-
-What happens if two doctors become unavailable?
-
-How should staff be allocated?
-
-When is the expected peak?
-
-How can waiting time be reduced?
-
-What is the current operational risk?
-
-Why was this recommendation generated?
-
-The goal is to make complex operational information easier to understand and act upon.
-
-🔁 12. Continuous Improvement Loop
-
-CareFlow AI follows a closed operational intelligence loop:
-
-┌───────────┐
-│  PREDICT  │
-└─────┬─────┘
-      ↓
-┌─────────────┐
-│ RECOMMEND   │
-└──────┬──────┘
-       ↓
-┌─────────────┐
-│  SIMULATE   │
-└──────┬──────┘
-       ↓
-┌─────────────┐
-│     ACT     │
-└──────┬──────┘
-       ↓
-┌─────────────┐
-│  EVALUATE   │
-└──────┬──────┘
-       ↓
-┌─────────────┐
-│   IMPROVE   │
-└──────┬──────┘
-       │
-       └──────────────→ PREDICT
-
-Recommendations can be evaluated as:
-
-Effective
-Partially Effective
-Not Effective
-
-This creates a foundation for continuously improving operational decisions.
-
-🧩 System Architecture
-              Hospital / Simulated Data
-                        │
-                        ▼
-              ┌──────────────────┐
-              │ Operational State│
-              └────────┬─────────┘
-                       │
-          ┌────────────┴────────────┐
-          ▼                         ▼
-   Deterministic Metrics       AI Intelligence
-          │                         │
-          │                    Google Gemini
-          │                         │
-          ▼                         ▼
- Queue Pressure              Root Cause Analysis
- Utilization                 Forecast Insights
- Waiting Time                Recommendations
- Stress Score                Copilot
- Scenario Metrics            Explanations
-          │                         │
-          └────────────┬────────────┘
-                       ▼
-              Bottleneck Detection
-                       │
-                       ▼
-              AI Action Recommendation
-                       │
-                       ▼
-                What-If Simulation
-                       │
-                       ▼
-                Expected Impact
-                       │
-                       ▼
-                  Evaluation
-                       │
-                       └──────→ Improvement Loop
-🤖 Where Gemini Fits
-
-Google Gemini provides the intelligent reasoning layer of CareFlow AI.
-
-Gemini is used for:
-Operational reasoning
-Bottleneck explanations
-Root-cause interpretation
-Recommendation generation
-Forecast interpretation
-Risk explanation
-Scenario reasoning
-Copilot conversations
-Explainable AI responses
-Deterministic logic handles measurable metrics such as:
-Queue pressure
-Resource utilization
-Scenario calculations
-Percentage changes
-Before-vs-after comparisons
-
-This hybrid approach combines:
-
-Reliable calculations + AI reasoning
-
-🛠️ Technology Stack
-Technology	Purpose
-React	Frontend application
-TypeScript	Type-safe development
-Vite	Development & build tooling
-CSS	Responsive UI & visual design
-Google Gemini	AI reasoning & Copilot
-Google AI Studio	AI application development
-Simulated Hospital Data	Prototype operational environment
-🎨 Design Philosophy
-
-CareFlow AI is designed as a hospital command center, rather than a conventional analytics dashboard.
-
-Design priorities:
-Clean information hierarchy
-Minimal visual clutter
-Fast operational understanding
-Clear warnings
-Explainable AI
-Scenario-driven interaction
-Judge/demo-friendly visualization
-Light healthcare-inspired visual language
-🧪 Demo Scenarios
-
-The platform can demonstrate different operational conditions:
-
-🟢 Normal Day
-
-Stable patient arrivals and balanced resources.
-
-🟡 Morning Peak
-
-Increasing arrivals create rising queue pressure.
-
-🟠 Patient Surge
-
-Patient demand increases rapidly and stresses departments.
-
-🔴 Staff Shortage
-
-Reduced staff availability creates resource constraints.
-
-🚨 Emergency Surge
-
-Emergency arrivals and priority load increase simultaneously.
-
-The connected dashboard updates the operational state across predictions, bottlenecks, recommendations, simulation and digital-twin views.
-
-🏆 What Makes CareFlow AI Different?
-
-Traditional dashboards answer:
-
-"What is happening?"
-
-CareFlow AI aims to answer:
-
-"What is happening?"
-
-"Why is it happening?"
-
-"What will happen next?"
-
-"What should we consider doing?"
-
-"What happens if we do it?"
-
-"Did the intervention work?"
-
-That creates a shift from:
-
-MONITOR
-   ↓
-REACT
-
-to:
-
-PREDICT
-   ↓
-EXPLAIN
-   ↓
-RECOMMEND
-   ↓
-SIMULATE
-   ↓
-ACT
-   ↓
-EVALUATE
-🔐 Reliability & Safety
-
-CareFlow AI is an operational decision-support prototype.
-
-It does not provide:
-
-Medical diagnosis
-Treatment recommendations
-Clinical decision-making
-
-The prototype uses simulated/demo hospital data for operational modeling.
-
-The system is designed with:
-
-AI fallback behavior
-Input validation
-Error handling
-Explainability indicators
-Forecast confidence
-Data-quality indicators
-Simulated/projected labels
-🚀 Getting Started
-Prerequisites
-
-Make sure you have:
-
-Node.js
-npm
-A Google AI Studio / Gemini-compatible setup
-Installation
-
-Clone the repository:
-
+| Patient demand changes | Arrival and demand forecasting |
+| Queues begin to build | Queue-pressure and waiting-time insights |
+| A department becomes constrained | Bottleneck detection and root-cause explanations |
+| Resources are unevenly used | Staff and resource recommendations |
+| Teams need to compare possible actions | What-if and intervention simulation |
+| Operational data is hard to interpret | Gemini-powered CareFlow Copilot |
+
+## 🚀 Core capabilities
+
+### 📊 Hospital operations dashboard
+A unified view of patient arrivals, waiting patients, department workload, staff availability, consultation rooms, registration counters and resource utilization.
+
+### 🔮 Predictive intelligence
+Explore projected patient arrivals, peak periods, waiting-time trends, future queue pressure and potential resource shortages, with confidence and data-quality indicators.
+
+### 🚦 Early warnings & bottleneck analysis
+Surface operational pressure, identify where flow may become constrained, and explain contributing factors and possible downstream effects.
+
+### 🤖 AI-assisted recommendations
+Generate explainable suggestions around doctor, nurse, counter and room allocation, including the potential impact of leaving an issue unaddressed.
+
+### 🧪 What-if & intervention simulation
+Adjust demand, staffing, room availability and consultation duration to compare possible scenarios and projected operational outcomes.
+
+### 🏥 Hospital digital twin
+Visualize a simplified patient journey through registration, waiting, consultation, lab, pharmacy and discharge, alongside department load and resource pressure.
+
+### 🚑 Emergency & priority scenarios
+Explore emergency surges, priority-patient loads and staffing constraints in a controlled simulation environment.
+
+### 💬 CareFlow Copilot
+A Gemini-powered conversational layer that uses the current application context to help explain operational conditions and recommendations.
+
+## 🗺️ How the system fits together
+
+```mermaid
+flowchart TD
+    A[Hospital / Demo Data] --> B[Operational State]
+    B --> C[Metrics & Simulation]
+    B --> D[Google Gemini]
+    C --> E[Queue Pressure • Utilization • Waiting Time]
+    D --> F[Explanations • Insights • Copilot]
+    E --> G[Bottleneck & Risk Analysis]
+    F --> G
+    G --> H[Operational Recommendations]
+    H --> I[What-if Simulation]
+    I --> J[Evaluate Projected Impact]
+    J --> K[Continuous Improvement]
+```
+
+## 🧰 Technology stack
+
+| Technology | Role |
+|---|---|
+| React 19 | Interactive frontend |
+| TypeScript | Type-safe application development |
+| Vite | Development server and build tooling |
+| CSS | Interface styling and responsive presentation |
+| Google GenAI SDK / Gemini | AI reasoning and Copilot experience |
+| Express | Server-side application support |
+| npm | Dependency management |
+
+## ⚙️ Run locally
+
+### Prerequisites
+- Node.js (compatible with the Vite version in the project)
+- npm
+- A Google AI Studio API key for Gemini-powered features
+
+### 1. Clone the repository
+```bash
 git clone https://github.com/Kevin-S1608/CareFlow-AI-Hospital-Operations.git
-
-Move into the project:
-
 cd CareFlow-AI-Hospital-Operations
+```
 
-Install dependencies:
-
+### 2. Install dependencies
+```bash
 npm install
+```
 
-Start the development server:
+### 3. Configure environment variables
+Review the included `.env.example` and follow its variable names. Add your own Gemini API key to a local `.env.local` file if required by the application.
 
+**Never commit API keys or private credentials.**
+
+### 4. Start the development server
+```bash
 npm run dev
+```
 
-The application will then be available through the local Vite development URL.
+Open the local URL printed by Vite in your terminal.
 
-📁 Project Structure
-CareFlow-AI-Hospital-Operations/
-│
-├── src/
-│   ├── components/
-│   │   ├── Sidebar.tsx
-│   │   ├── Header.tsx
-│   │   ├── Charts.tsx
-│   │   ├── Overview.tsx
-│   │   ├── PredictionsView.tsx
-│   │   ├── DepartmentsView.tsx
-│   │   ├── ResourcesView.tsx
-│   │   ├── BottlenecksView.tsx
-│   │   ├── RecommendationsView.tsx
-│   │   ├── SimulationLabView.tsx
-│   │   ├── DigitalTwinView.tsx
-│   │   ├── EmergencyModeView.tsx
-│   │   ├── CopilotView.tsx
-│   │   └── TimelineView.tsx
-│   │
-│   ├── data/
-│   │   └── hospitalData.ts
-│   │
-│   ├── App.tsx
-│   ├── main.tsx
-│   ├── index.css
-│   └── types.ts
-│
-├── index.html
-├── package.json
-├── vite.config.ts
-├── tsconfig.json
-├── metadata.json
-└── .env.example
-📈 Future Scope
+### 5. Create a production build
+```bash
+npm run build
+```
 
-CareFlow AI can be extended toward real-world hospital environments through:
+## 🗂️ Main application areas
 
-Live hospital information system integration
-Real-time patient arrival streams
-Historical hospital datasets
-Advanced time-series forecasting
-Multi-hospital command centers
-Automated staffing optimization
-Real-time IoT resource monitoring
-Hospital-specific model calibration
-Advanced intervention outcome tracking
-Role-based dashboards for administrators and department managers
-🎯 Project Vision
+The frontend is organized around operational views such as:
 
-CareFlow AI aims to move hospital operations from reactive management to predictive operations.
+- Overview and dashboard
+- Predictions and departments
+- Resource monitoring
+- Bottleneck analysis
+- Recommendations
+- Simulation lab
+- Hospital digital twin
+- Emergency mode
+- CareFlow Copilot
+- Operational timeline
 
-The long-term vision is a hospital command center that can continuously:
+## 🧪 Demo scenarios
 
-Sense → Predict → Explain → Recommend → Simulate → Act → Learn
+| Scenario | What it helps explore |
+|---|---|
+| 🟢 Normal day | Balanced arrivals and resources |
+| 🟡 Morning peak | Demand increase and queue growth |
+| 🟠 Patient surge | Rapidly rising department pressure |
+| 🔴 Staff shortage | Reduced capacity and resource constraints |
+| 🚨 Emergency surge | Increased emergency and priority load |
 
-⚠️ Disclaimer
+## 🏆 Project journey
 
-CareFlow AI is an operational decision-support prototype using simulated data. It does not provide medical diagnosis or treatment recommendations.
+CareFlow AI was developed during the **Gen AI Launchpad** at **S.A. Engineering College** by team **CODEX3**, with the goal of exploring how generative AI and operational simulation could support more proactive hospital management.
 
-👥 Team
+## 🔭 Future directions
 
-CareFlow AI
+- Integration with authorized hospital information systems
+- Testing with suitable historical and real-time operational datasets
+- More advanced forecasting and model evaluation
+- Multi-hospital operational views
+- Improved resource optimization and intervention tracking
+- Role-based dashboards for hospital operations teams
 
-Built as an AI-powered hospital operations prototype using Google AI Studio and Gemini.
+## 🔐 Important scope & safety note
 
-⭐ Support
+CareFlow AI is an **operational decision-support prototype** intended for demonstration and exploration. It uses simulated/demo operational data and is **not a clinical system**. It does not diagnose conditions, recommend treatments or replace qualified healthcare professionals. Forecasts and simulated outcomes are estimates, not guarantees. Any real-world use would require appropriate validation, privacy safeguards, security review and clinical/operational governance.
 
-If you find the concept interesting, consider giving the repository a ⭐ on GitHub.
+## 👥 Team
 
-CareFlow AI
+**CODEX3** · Gen AI Launchpad · S.A. Engineering College
 
-Predict. Optimize. Act.
+---
 
-
-### 🔥 One change I'd make before committing
-
-Your current AI Studio sync says **`README.md Deleted`**. After you push the 27 files, replace that deleted README with this one.
-
-Then your GitHub repo will look much more complete:
-
-**Code** → actual application  
-**README** → project story + architecture + features + setup  
-**Screenshots** → visual proof  
-**Demo** → judge presentation/video  
-
-And importantly, I deliberately **didn't claim real hospital deployment or real clinical accuracy**—your 
+<p align="center">
+  <strong>CareFlow AI</strong><br/>
+  <em>Predict. Optimize. Act.</em><br/><br/>
+  If this project interests you, consider giving the repository a ⭐.
+</p>
