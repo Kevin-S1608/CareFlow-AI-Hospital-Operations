@@ -11,7 +11,6 @@
 <rect width="1200" height="360" rx="26" fill="url(#bg)"/>
 <rect width="1200" height="360" rx="26" fill="url(#grid)"/>
 <circle cx="1110" cy="28" r="190" fill="#69e6d3" opacity=".045"/>
-<!-- LEFT: brand area -->
 <g font-family="Arial,Helvetica,sans-serif">
   <g transform="translate(72 68)">
     <rect width="42" height="42" rx="12" fill="#dffff8" fill-opacity=".13" stroke="#8af3df" stroke-opacity=".65"/>
@@ -21,21 +20,18 @@
   <text x="75" y="198" fill="#8ef0df" font-size="16" font-weight="700" letter-spacing="2.6">HOSPITAL OPERATIONS PLATFORM</text>
   <text x="75" y="242" fill="#d7e9ef" font-size="18">A unified view of hospital activity.</text>
   <text x="75" y="269" fill="#d7e9ef" font-size="18">Plan smarter. Respond faster. Coordinate better.</text>
-  <rect x="75" y="296" width="238" height="34" rx="17" fill="#d5fff5" fill-opacity=".12" stroke="#9af3df" stroke-opacity=".45"/>
-  <text x="194" y="318" text-anchor="middle" fill="#e4fff8" font-size="12" font-weight="700" letter-spacing="1">PREDICT • COORDINATE • IMPROVE</text>
+  <rect x="75" y="296" width="300" height="34" rx="17" fill="#d5fff5" fill-opacity=".12" stroke="#9af3df" stroke-opacity=".45"/>
+  <text x="225" y="318" text-anchor="middle" fill="#e4fff8" font-size="11" font-weight="700" letter-spacing=".55">PREDICT • COORDINATE • IMPROVE</text>
 </g>
-<!-- RIGHT: dashboard card, cleanly separated from brand -->
 <g filter="url(#shadow)">
   <rect x="625" y="35" width="520" height="290" rx="18" fill="#0c1d2c" stroke="#82e9da" stroke-opacity=".48" stroke-width="1.5"/>
   <rect x="639" y="49" width="492" height="262" rx="11" fill="url(#panel)"/>
 </g>
 <g font-family="Arial,Helvetica,sans-serif">
-  <!-- dashboard header -->
   <text x="662" y="79" fill="#effffb" font-size="14" font-weight="700" letter-spacing="1.4">HOSPITAL OPERATIONS OVERVIEW</text>
   <circle cx="1092" cy="74" r="4.5" fill="#79e8b9"/>
   <text x="1107" y="78" fill="#a8efdb" font-size="10" text-anchor="end">MONITORING</text>
   <path d="M661 92H1108" stroke="#a8d9df" stroke-opacity=".18"/>
-  <!-- three aligned metric cards -->
   <g>
     <rect x="661" y="105" width="143" height="66" rx="9" fill="#244b60"/>
     <text x="675" y="126" fill="#b7dce2" font-size="10" font-weight="700" letter-spacing=".7">PATIENTS</text>
@@ -47,13 +43,11 @@
     <text x="979" y="126" fill="#b7dce2" font-size="10" font-weight="700" letter-spacing=".7">STAFF ON DUTY</text>
     <text x="979" y="155" fill="#f4fffc" font-size="27" font-weight="700">36</text>
   </g>
-  <!-- lower left: patient flow chart -->
   <rect x="661" y="184" width="274" height="108" rx="9" fill="#19374b"/>
   <text x="677" y="205" fill="#c8e6e8" font-size="11" font-weight="700" letter-spacing=".8">PATIENT FLOW TREND</text>
   <path d="M680 266 L716 250 L751 258 L787 230 L822 239 L858 218 L916 226" fill="none" stroke="#7ce8d5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M680 266 L716 250 L751 258 L787 230 L822 239 L858 218 L916 226 L916 278 L680 278Z" fill="#65dcca" opacity=".09"/>
   <g fill="#8af3df"><circle cx="716" cy="250" r="3"/><circle cx="787" cy="230" r="3"/><circle cx="858" cy="218" r="3"/></g>
-  <!-- lower right: alerts -->
   <rect x="947" y="184" width="161" height="108" rx="9" fill="#19374b"/>
   <text x="962" y="205" fill="#c8e6e8" font-size="11" font-weight="700" letter-spacing=".8">LIVE ALERTS</text>
   <circle cx="965" cy="229" r="4" fill="#ffc66e"/>
