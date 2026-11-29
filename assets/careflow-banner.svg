@@ -1,75 +1,81 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-<title id="title">CareFlow AI — Better connection between patients and doctors</title>
-<desc id="desc">A premium healthcare technology banner showing a patient and doctor connected through clear communication, with CareFlow AI branding and a concise promise of easier coordination.</desc>
+<title id="title">CareFlow AI — Better conversations. Better coordination.</title>
+<desc id="desc">A vibrant, modern healthcare technology banner in deep indigo, electric violet, aqua and coral. CareFlow AI branding sits beside a lively illustration of a patient and doctor connected through conversation.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081631"/><stop offset=".58" stop-color="#123777"/><stop offset="1" stop-color="#2458a8"/></linearGradient>
- <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8bb8ff"/><stop offset="1" stop-color="#3975e8"/></linearGradient>
- <linearGradient id="whiteCard" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#eaf1ff"/></linearGradient>
- <radialGradient id="glow"><stop stop-color="#79aaff" stop-opacity=".32"/><stop offset="1" stop-color="#79aaff" stop-opacity="0"/></radialGradient>
- <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#020817" flood-opacity=".32"/></filter>
- <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#dce9ff" stroke-opacity=".045"/></pattern>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17133f"/><stop offset=".55" stop-color="#29216d"/><stop offset="1" stop-color="#3b2a91"/></linearGradient>
+ <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a58bff"/><stop offset="1" stop-color="#7155f5"/></linearGradient>
+ <linearGradient id="aqua" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#75f4d5"/><stop offset="1" stop-color="#25cdbb"/></linearGradient>
+ <linearGradient id="coral" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb19a"/><stop offset="1" stop-color="#ff786f"/></linearGradient>
+ <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#f1efff"/></linearGradient>
+ <radialGradient id="orb"><stop stop-color="#9b83ff" stop-opacity=".48"/><stop offset="1" stop-color="#9b83ff" stop-opacity="0"/></radialGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="12" stdDeviation="13" flood-color="#080624" flood-opacity=".35"/></filter>
+ <pattern id="dots" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#d9d1ff" opacity=".13"/></pattern>
 </defs>
 <rect width="1200" height="360" rx="26" fill="url(#bg)"/>
-<rect width="1200" height="360" rx="26" fill="url(#grid)"/>
-<circle cx="940" cy="176" r="265" fill="url(#glow)"/>
-<path d="M0 322C240 270 420 375 680 316S1000 270 1200 306" fill="none" stroke="#b9d3ff" stroke-opacity=".09" stroke-width="1.4"/>
+<rect width="1200" height="360" rx="26" fill="url(#dots)"/>
+<circle cx="1000" cy="170" r="280" fill="url(#orb)"/>
+<path d="M0 320C245 270 430 380 690 318S1015 264 1200 300" fill="none" stroke="#b3a4ff" stroke-opacity=".14" stroke-width="1.5"/>
 <g font-family="Inter,Segoe UI,Arial,sans-serif">
- <g transform="translate(76 67)">
-  <rect width="48" height="48" rx="15" fill="#ffffff" fill-opacity=".12" stroke="#b7d0ff" stroke-opacity=".5"/>
-  <path d="M24 11v26M11 24h26" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round"/>
+ <g transform="translate(76 62)">
+  <rect width="50" height="50" rx="16" fill="url(#aqua)"/>
+  <path d="M25 12v26M12 25h26" stroke="#17204f" stroke-width="5" stroke-linecap="round"/>
  </g>
- <text x="76" y="174" fill="#ffffff" font-size="62" font-weight="760" letter-spacing="-2.4">CareFlow AI</text>
- <text x="80" y="211" fill="#a9caff" font-size="13" font-weight="750" letter-spacing="2">PATIENT–DOCTOR COORDINATION</text>
- <text x="80" y="257" fill="#f4f7ff" font-size="20" font-weight="600">Better conversations. Better coordination.</text>
- <text x="80" y="287" fill="#c6d8f7" font-size="15">Bringing patients and doctors closer,</text>
- <text x="80" y="309" fill="#c6d8f7" font-size="15">so every step feels clearer.</text>
+ <text x="76" y="170" fill="#ffffff" font-size="62" font-weight="780" letter-spacing="-2.6">CareFlow AI</text>
+ <rect x="80" y="190" width="302" height="29" rx="14.5" fill="#a58bff" fill-opacity=".22" stroke="#bcaeff" stroke-opacity=".45"/>
+ <text x="231" y="209" text-anchor="middle" fill="#e5ddff" font-size="11" font-weight="750" letter-spacing="1.6">PATIENT–DOCTOR COORDINATION</text>
+ <text x="80" y="260" fill="#ffffff" font-size="21" font-weight="650">Better conversations.</text>
+ <text x="80" y="289" fill="#8cf1dc" font-size="21" font-weight="650">Better coordination.</text>
+ <g transform="translate(80 319)">
+  <circle cx="4" cy="0" r="3.5" fill="#ff9c8b"/>
+  <text x="17" y="4" fill="#d7d2ff" font-size="10.5" font-weight="700" letter-spacing="1.2">HEALTHCARE, MORE CONNECTED</text>
+ </g>
 </g>
-<!-- A visual metaphor for two-way care and communication -->
+<!-- Bold connected-care illustration -->
 <g>
- <circle cx="914" cy="180" r="154" fill="#ffffff" fill-opacity=".035" stroke="#c3d8ff" stroke-opacity=".13"/>
- <circle cx="914" cy="180" r="128" fill="none" stroke="#c3d8ff" stroke-opacity=".12" stroke-dasharray="3 9"/>
- <path d="M815 183C850 112 971 112 1010 183" fill="none" stroke="#82b4ff" stroke-width="3" stroke-linecap="round" stroke-dasharray="5 8" opacity=".85"/>
- <path d="M1010 183C972 253 850 253 815 183" fill="none" stroke="#82e0c6" stroke-width="3" stroke-linecap="round" stroke-dasharray="5 8" opacity=".85"/>
- <circle cx="815" cy="183" r="6" fill="#8ebaff"/><circle cx="1010" cy="183" r="6" fill="#82e0c6"/>
+ <circle cx="920" cy="181" r="157" fill="#8b73ff" opacity=".12"/>
+ <circle cx="920" cy="181" r="130" fill="none" stroke="#c4b8ff" stroke-opacity=".22" stroke-dasharray="4 9"/>
+ <path d="M808 182C840 112 1000 112 1032 182" fill="none" stroke="url(#aqua)" stroke-width="4" stroke-linecap="round"/>
+ <path d="M1032 182C1000 251 840 251 808 182" fill="none" stroke="url(#coral)" stroke-width="4" stroke-linecap="round"/>
+ <circle cx="808" cy="182" r="7" fill="#78efd5"/><circle cx="1032" cy="182" r="7" fill="#ff9b89"/>
 </g>
-<!-- Patient portrait card -->
+<!-- Patient card -->
 <g filter="url(#shadow)">
- <rect x="718" y="93" width="154" height="184" rx="20" fill="url(#whiteCard)"/>
- <rect x="734" y="109" width="122" height="105" rx="14" fill="#dce9ff"/>
- <circle cx="795" cy="151" r="24" fill="#e8b895"/>
- <path d="M771 149c1-22 12-31 27-29 15 2 23 13 21 29-8-8-15-12-26-12-8 0-15 4-22 12z" fill="#4a3c3a"/>
- <path d="M759 205c3-27 17-39 36-39s33 12 36 39" fill="#4f83d9"/>
- <path d="M782 176l13 14 13-14" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
- <text x="795" y="237" text-anchor="middle" fill="#1a2d50" font-size="12" font-weight="750">PATIENT</text>
- <text x="795" y="254" text-anchor="middle" fill="#7484a2" font-size="9">Your care, understood</text>
+ <rect x="714" y="91" width="158" height="190" rx="23" fill="url(#card)"/>
+ <rect x="729" y="106" width="128" height="112" rx="16" fill="#d9f8f1"/>
+ <circle cx="793" cy="151" r="25" fill="#d99e79"/>
+ <path d="M768 151c-1-22 11-34 27-34 16 0 27 12 25 34-8-9-16-13-26-13-10 0-18 4-26 13z" fill="#40304b"/>
+ <path d="M755 211c3-29 18-42 38-42s35 13 38 42" fill="#27bfae"/>
+ <path d="M780 177l13 13 13-13" fill="none" stroke="#eafffb" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="793" y="244" text-anchor="middle" fill="#292454" font-size="12" font-weight="800" letter-spacing=".6">PATIENT</text>
+ <text x="793" y="261" text-anchor="middle" fill="#777393" font-size="9.5">Be heard. Stay informed.</text>
 </g>
-<!-- Doctor portrait card -->
+<!-- Doctor card -->
 <g filter="url(#shadow)">
- <rect x="956" y="93" width="154" height="184" rx="20" fill="url(#whiteCard)"/>
- <rect x="972" y="109" width="122" height="105" rx="14" fill="#dce9ff"/>
- <circle cx="1033" cy="151" r="24" fill="#c98f6c"/>
- <path d="M1009 149c0-20 10-30 25-30 14 0 25 10 25 30-8-8-16-11-25-11s-17 3-25 11z" fill="#303b4e"/>
- <path d="M997 205c3-27 17-39 36-39s33 12 36 39" fill="#ffffff"/>
- <path d="M1017 174l16 17 16-17" fill="none" stroke="#5a8ce0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
- <rect x="1027" y="179" width="12" height="26" rx="3" fill="#78a5ed"/>
- <text x="1033" y="237" text-anchor="middle" fill="#1a2d50" font-size="12" font-weight="750">DOCTOR</text>
- <text x="1033" y="254" text-anchor="middle" fill="#7484a2" font-size="9">Care, made clearer</text>
+ <rect x="968" y="91" width="158" height="190" rx="23" fill="url(#card)"/>
+ <rect x="983" y="106" width="128" height="112" rx="16" fill="#eee8ff"/>
+ <circle cx="1047" cy="151" r="25" fill="#bd8062"/>
+ <path d="M1022 150c0-22 10-34 26-34 17 0 27 12 26 34-7-8-15-12-26-12-10 0-18 4-26 12z" fill="#292a46"/>
+ <path d="M1009 211c3-29 18-42 38-42s35 13 38 42" fill="#ffffff"/>
+ <path d="M1031 177l16 16 16-16" fill="none" stroke="#8b70f4" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M1047 181v27" stroke="#8b70f4" stroke-width="6" stroke-linecap="round"/>
+ <text x="1047" y="244" text-anchor="middle" fill="#292454" font-size="12" font-weight="800" letter-spacing=".6">DOCTOR</text>
+ <text x="1047" y="261" text-anchor="middle" fill="#777393" font-size="9.5">Listen. Guide. Coordinate.</text>
 </g>
-<!-- Conversation symbol at the centre -->
+<!-- Central chat badge -->
 <g filter="url(#shadow)">
- <circle cx="914" cy="181" r="34" fill="#ffffff"/>
- <circle cx="914" cy="181" r="29" fill="url(#blue)"/>
- <path d="M900 172h28a5 5 0 0 1 5 5v12a5 5 0 0 1-5 5h-12l-8 6v-6h-8a5 5 0 0 1-5-5v-12a5 5 0 0 1 5-5z" fill="#ffffff"/>
- <circle cx="908" cy="183" r="2" fill="#3975e8"/><circle cx="916" cy="183" r="2" fill="#3975e8"/><circle cx="924" cy="183" r="2" fill="#3975e8"/>
+ <circle cx="920" cy="181" r="39" fill="#ffffff"/>
+ <circle cx="920" cy="181" r="33" fill="url(#violet)"/>
+ <path d="M904 165h32a6 6 0 0 1 6 6v16a6 6 0 0 1-6 6h-13l-9 7v-7h-10a6 6 0 0 1-6-6v-16a6 6 0 0 1 6-6z" fill="#ffffff"/>
+ <circle cx="912" cy="180" r="2.4" fill="#7258e8"/><circle cx="920" cy="180" r="2.4" fill="#7258e8"/><circle cx="928" cy="180" r="2.4" fill="#7258e8"/>
 </g>
-<!-- Small floating conversation cues -->
+<!-- Floating message chips -->
 <g filter="url(#shadow)">
- <rect x="861" y="51" width="104" height="35" rx="12" fill="#ffffff"/>
- <circle cx="877" cy="68.5" r="5" fill="#31b58b"/>
- <path d="M889 64h62M889 72h42" stroke="#8da0bf" stroke-width="3" stroke-linecap="round"/>
- <rect x="867" y="288" width="112" height="35" rx="12" fill="#ffffff"/>
- <path d="M881 305h16M889 297v16" stroke="#3975e8" stroke-width="2.5" stroke-linecap="round"/>
- <path d="M905 301h60M905 309h47" stroke="#8da0bf" stroke-width="3" stroke-linecap="round"/>
+ <rect x="858" y="43" width="112" height="36" rx="13" fill="#ffffff"/>
+ <circle cx="875" cy="61" r="5" fill="#27c5a9"/>
+ <path d="M888 57h67M888 65h47" stroke="#aaa5c7" stroke-width="3" stroke-linecap="round"/>
+ <rect x="872" y="293" width="119" height="36" rx="13" fill="#ffffff"/>
+ <circle cx="890" cy="311" r="5" fill="#ff8b7d"/>
+ <path d="M903 307h72M903 315h52" stroke="#aaa5c7" stroke-width="3" stroke-linecap="round"/>
 </g>
-<g fill="#9fc2ff" opacity=".85"><circle cx="1092" cy="62" r="3"/><circle cx="1120" cy="92" r="2"/><circle cx="735" cy="302" r="2.5"/><circle cx="1087" cy="302" r="2"/></g>
+<g fill="#a994ff"><circle cx="1102" cy="65" r="3.5"/><circle cx="1130" cy="98" r="2.5"/><circle cx="738" cy="305" r="3"/><circle cx="1096" cy="305" r="2.5"/></g>
 </svg>
