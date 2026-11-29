@@ -18,7 +18,7 @@
 
 ---
 
-## ✨ The idea
+## 💡✨ The idea
 
 Hospitals are dynamic environments. Patient arrivals fluctuate, queues build up, departments become overloaded and staff or room availability can change quickly. A dashboard that only reports the current situation may not be enough.
 
@@ -26,18 +26,18 @@ Hospitals are dynamic environments. Patient arrivals fluctuate, queues build up,
 
 > **Predict → Explain → Recommend → Simulate → Evaluate**
 
-## 🧭 At a glance
+## 🧭📌 At a glance
 
-| Challenge | CareFlow AI capability |
+| ⚡ Challenge | 💡 CareFlow AI capability |
 |---|---|
-| Patient demand changes | Arrival and demand forecasting |
-| Queues begin to build | Queue-pressure and waiting-time insights |
-| A department becomes constrained | Bottleneck detection and root-cause explanations |
-| Resources are unevenly used | Staff and resource recommendations |
-| Teams need to compare possible actions | What-if and intervention simulation |
-| Operational data is hard to interpret | Gemini-powered CareFlow Copilot |
+| 📈 Patient demand changes | Arrival and demand forecasting |
+| ⏳ Queues begin to build | Queue-pressure and waiting-time insights |
+| 🚧 A department becomes constrained | Bottleneck detection and root-cause explanations |
+| 🧑‍⚕️ Resources are unevenly used | Staff and resource recommendations |
+| 🧪 Teams need to compare possible actions | What-if and intervention simulation |
+| 💬 Operational data is hard to interpret | Gemini-powered CareFlow Copilot |
 
-## 🚀 Core capabilities
+## 🚀✨ Core capabilities
 
 ### 📊 Hospital operations dashboard
 A unified view of patient arrivals, waiting patients, department workload, staff availability, consultation rooms, registration counters and resource utilization.
@@ -63,7 +63,7 @@ Explore emergency surges, priority-patient loads and staffing constraints in a c
 ### 💬 CareFlow Copilot
 A Gemini-powered conversational layer that uses the current application context to help explain operational conditions and recommendations.
 
-## 🗺️ How the system fits together
+## 🗺️🔄 How the system fits together
 
 ```mermaid
 flowchart TD
@@ -80,7 +80,7 @@ flowchart TD
     J --> K[Continuous Improvement]
 ```
 
-## 🧰 Technology stack
+## 🧰⚙️ Technology stack
 
 | Technology | Role |
 |---|---|
@@ -92,7 +92,7 @@ flowchart TD
 | Express | Server-side application support |
 | npm | Dependency management |
 
-## ⚙️ Run locally
+## ⚙️💻 Run locally
 
 ### Prerequisites
 - Node.js (compatible with the Vite version in the project)
@@ -127,22 +127,22 @@ Open the local URL printed by Vite in your terminal.
 npm run build
 ```
 
-## 🗂️ Main application areas
+## 🗂️🧩 Main application areas
 
 The frontend is organized around operational views such as:
 
-- Overview and dashboard
-- Predictions and departments
-- Resource monitoring
-- Bottleneck analysis
-- Recommendations
-- Simulation lab
-- Hospital digital twin
-- Emergency mode
-- CareFlow Copilot
-- Operational timeline
+- 🏠 Overview and dashboard
+- 🔮 Predictions and departments
+- 🧑‍⚕️ Resource monitoring
+- 🚧 Bottleneck analysis
+- 🤖 Recommendations
+- 🧪 Simulation lab
+- 🏥 Hospital digital twin
+- 🚑 Emergency mode
+- 💬 CareFlow Copilot
+- 🕒 Operational timeline
 
-## 🧪 Demo scenarios
+## 🧪🎬 Demo scenarios
 
 | Scenario | What it helps explore |
 |---|---|
@@ -152,26 +152,26 @@ The frontend is organized around operational views such as:
 | 🔴 Staff shortage | Reduced capacity and resource constraints |
 | 🚨 Emergency surge | Increased emergency and priority load |
 
-## 🏆 Project journey
+## 🏆🎓 Project journey
 
 CareFlow AI was developed during the **Gen AI Launchpad** at **S.A. Engineering College** by team **CODEX3**, with the goal of exploring how generative AI and operational simulation could support more proactive hospital management.
 
-## 🔭 Future directions
+## 🔭🚀 Future directions
 
-- Integration with authorized hospital information systems
-- Testing with suitable historical and real-time operational datasets
-- More advanced forecasting and model evaluation
-- Multi-hospital operational views
-- Improved resource optimization and intervention tracking
-- Role-based dashboards for hospital operations teams
+- 🔗 Integration with authorized hospital information systems
+- 📚 Testing with suitable historical and real-time operational datasets
+- 📈 More advanced forecasting and model evaluation
+- 🌐 Multi-hospital operational views
+- ⚙️ Improved resource optimization and intervention tracking
+- 👥 Role-based dashboards for hospital operations teams
 
-## 🔐 Important scope & safety note
+## 🔐🛡️ Important scope & safety note
 
 CareFlow AI is an **operational decision-support prototype** intended for demonstration and exploration. It uses simulated/demo operational data and is **not a clinical system**. It does not diagnose conditions, recommend treatments or replace qualified healthcare professionals. Forecasts and simulated outcomes are estimates, not guarantees. Any real-world use would require appropriate validation, privacy safeguards, security review and clinical/operational governance.
 
-## 👥 Team
+## 👥🤝 Team
 
-**CODEX3** · Gen AI Launchpad · S.A. Engineering College
+**🧑‍💻 CODEX3** · 🚀 Gen AI Launchpad · 🎓 S.A. Engineering College
 
 ---
 
